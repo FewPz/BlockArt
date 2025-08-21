@@ -1,0 +1,17 @@
+name: BlockArt
+main: com.blockart.plugin.BlockArtPlugin
+version: 1.0.0
+api-version: 1.21
+description: >
+  Render images into Minecraft using terracotta blocks.
+  Includes commands to download, list, create, and undo renders.
+authors: [ "FewFond_" ]
+commands:
+  blockpic:
+    description: Render images as block art
+    usage: /blockpic <download|create|list|undo>
+    permission: blockpic.admin
+permissions:
+  blockpic.admin:
+    description: Allows use of /blockpic commands
+    default: op
